@@ -11,6 +11,8 @@ Kelas: B
 <img width="540" height="1204" alt="KirimPesan" src="https://github.com/user-attachments/assets/4ee61935-edc5-438f-895b-7e46de3fd721" />
 <img width="540" height="1204" alt="PilihFoto" src="https://github.com/user-attachments/assets/d2004409-d0fa-4af2-8205-50805dcfe22a" />
 <img width="540" height="1204" alt="Foto" src="https://github.com/user-attachments/assets/0244f01d-3005-4138-be7e-321427757ceb" />
+<img width="540" height="1204" alt="TombolLogout" src="https://github.com/user-attachments/assets/ca06df54-cbb8-4e4e-8b90-d19b62c7654a" />
+
 
 
 
